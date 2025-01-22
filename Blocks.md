@@ -5,7 +5,7 @@ This is a list of all the blocks in the game, as well as their crafting recipes 
 ## Bundle of Sticks
 A bundle of sticks is really, exactly what it says. It a bundle of 9 sticks put together making a block. It is similar to the hay bale in appearance but uses the same sounds as a block of bamboo.
 
-A bundle of sticks can be mined by any means, including your fists, but it will be able to be mined faster when an axe is used.
+A bundle of sticks can be mined by any means, including your fists, but it will be able to be mined faster when an axe is used. It drops 9 sticks when mined.
 
 It has following crafting recipes:
 
@@ -18,7 +18,7 @@ When used with the Create mod, create automatically adds recipes for automated p
 ## Condensed Cocoa
 Condensed cocoa is 4 cocoa beans compressed together, making a block. It utilising 4 of the cocoa beans with a border as the texture and has the same sounds as a cocoa bean.
 
-Condensed cocoa can be mined by any means, including your fists, but it will be able to be mined faster when an axe is used.
+Condensed cocoa can be mined by any means, including your fists, but it will be able to be mined faster when an axe is used. It drops itself when mined.
 
 It has following crafting recipes:
 
@@ -31,7 +31,7 @@ When used with the Create mod, create automatically adds recipes for automated p
 ## Gold Painted Door
 Gold painted door is a wooden door painted with gold. It uses the same texture as the [Supplementaries mod](https://github.com/MehVahdJukaar/Supplementaries), all credit to the Supplemenataries Team and [the author of the texture](https://github.com/Plantkillable) for providing Carolina's Tweaks permission to use their gold door and trapdoor texture.
 
-It can be mined by any means, including your fists, but it will be able to be mined faster when an axe is used.
+It can be mined by any means, including your fists, but it will be able to be mined faster when an axe is used. It drops itself when mined.
 
 It has the following crafting recipe, and the door uses any vanilla wooden door and any wooden-based door another mod has added (as demonstrated):
 

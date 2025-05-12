@@ -5,5 +5,15 @@ This is a list of all of the additional recipes added into by Carolina's Tweaks 
 ## Soul Sand (bulk haunting)
 _Added in 1.0.2\_alpha_
 
+One soul sand yields a 12% chance for both (separately) three quartz and one gold nugget. 
+
 ![image](https://github.com/user-attachments/assets/5d14f9b4-312b-43eb-9436-fb87a053260e)
 ![image](https://github.com/user-attachments/assets/b3d3d3fe-d2c9-40ad-8573-7f867d472136)
+
+## Soul Soil (milling)
+_Added in 1.0.3\_alpha_
+
+One soul soil yields a 100% chance of one soul sand and a 25% chance of one gunpowder.
+
+![image](https://github.com/user-attachments/assets/98d3538b-873a-45e5-8f58-0f386bc5c37b)
+![image](https://github.com/user-attachments/assets/37281882-defd-4be6-bfff-a1dca3f39b9c)

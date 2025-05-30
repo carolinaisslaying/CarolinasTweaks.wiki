@@ -46,7 +46,7 @@ It has the following crafting recipe, and the door uses any vanilla wooden door 
 # Condensed Quartz Block
 _Added in 1.1.0\_stable_
 
-Condensed quartz block is made with 9 quartz. It is quite similar to the quartz block, other than its recipe, except, its hue is more blue-purple, reflecting its more dense nature. You can also turn it back into quartz.
+Condensed quartz block is made with 9 quartz. It is quite similar to the quartz block, other than its recipe, except, its hue is more blue-purple, reflecting its more dense nature. You can also turn it back into quartz. It drops itself when mined, and can only be mined with a pickaxe.
 
 It has the following crafting recipes:
 
@@ -57,7 +57,7 @@ It has the following crafting recipes:
 # Block of Gunpowder
 _Added in 1.1.0\_stable_
 
-Block of gunpowder is made with 9 gunpowder. It operates much like sand, and its texture is similar to sand, but recoloured to the colours of the gunpowder item. It can be made back into gunpowder. Like sand, it is affected by gravity. Additionally, it is flammable, like wood.
+Block of gunpowder is made with 9 gunpowder. It operates much like sand, and its texture is similar to sand, but recoloured to the colours of the gunpowder item. It can be made back into gunpowder. Like sand, it is affected by gravity. Additionally, it is flammable, like wood. It drops itself like sand.
 
 It has the following crafting recipes:
 

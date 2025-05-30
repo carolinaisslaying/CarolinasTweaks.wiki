@@ -7,7 +7,7 @@ _Added in 1.0.0\_alpha_
 
 A bundle of sticks is really, exactly what it says. It a bundle of 9 sticks put together making a block. It is similar to the hay bale in appearance but uses the same sounds as a block of bamboo.
 
-A bundle of sticks can be mined by any means, including your fists, but it will be able to be mined faster when an axe is used. It drops 9 sticks when mined.
+A bundle of sticks can be mined by any means, including your fists, but it will be able to be mined faster when an axe is used. It drops 9 sticks when mined. Additionally, it is flammable, like wood, as of 1.1.0\_stable.
 
 It has following crafting recipes:
 
@@ -43,7 +43,24 @@ It has the following crafting recipe, and the door uses any vanilla wooden door 
 
 ![ezgif-5-53b420ce22](https://github.com/user-attachments/assets/afffecd5-04c2-4922-992f-913b7fb051f0)
 
+# Condensed Quartz Block
+_Added in 1.1.0\_stable_
 
+Condensed quartz block is made with 9 quartz. It is quite similar to the quartz block, other than its recipe, except, its hue is more blue-purple, reflecting its more dense nature. You can also turn it back into quartz.
 
+It has the following crafting recipes:
 
+![image](https://github.com/user-attachments/assets/0fb9ceda-1bdc-48da-86dc-c1be87ca19ab)
 
+![image](https://github.com/user-attachments/assets/516bb86a-efe2-4504-99b5-a056891beb87)
+
+# Block of Gunpowder
+_Added in 1.1.0\_stable_
+
+Block of gunpowder is made with 9 gunpowder. It operates much like sand, and its texture is similar to sand, but recoloured to the colours of the gunpowder item. It can be made back into gunpowder. Like sand, it is affected by gravity. Additionally, it is flammable, like wood.
+
+It has the following crafting recipes:
+
+![image](https://github.com/user-attachments/assets/072e0a24-390c-40df-81b3-7af76369c6f6)
+
+![image](https://github.com/user-attachments/assets/f3986dab-f91d-4aa8-8afc-2c1d8d2e655e)

@@ -17,3 +17,12 @@ One soul soil yields a 100% chance of one soul sand and a 25% chance of one gunp
 
 ![image](https://github.com/user-attachments/assets/98d3538b-873a-45e5-8f58-0f386bc5c37b)
 ![image](https://github.com/user-attachments/assets/37281882-defd-4be6-bfff-a1dca3f39b9c)
+
+## Quartz (crafting)
+_Added in 1.1.0\_stable_
+
+Quartz can be crafted with a block of quartz, turning it back into 4 quartz. 
+
+![image](https://github.com/user-attachments/assets/227d94cf-a4c0-4f48-a2a8-05cd954dca64)
+
+

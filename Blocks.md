@@ -54,6 +54,13 @@ It has the following crafting recipes:
 
 ![image](https://github.com/user-attachments/assets/516bb86a-efe2-4504-99b5-a056891beb87)
 
+## Variants
+_Added in 1.2.0\_stable_
+
+You may craft variants of the condensed quartz block (slab, stairs, pillar, chiselled block, and bricks). These follow the exact same crafting recipes as the standard quartz variants require to make, taking in condensed quartz block as the input. They may also be made using stonecutting. 
+
+![](https://cdn.modrinth.com/data/wga4qxWR/images/9646c7e3160c1043a0ae06052c6cbe38d6eda72a.png)
+
 # Block of Gunpowder
 _Added in 1.1.0\_stable_
 

@@ -62,7 +62,7 @@ You may craft variants of the condensed quartz block (slab, stairs, pillar, chis
 ![](https://cdn.modrinth.com/data/wga4qxWR/images/9646c7e3160c1043a0ae06052c6cbe38d6eda72a.png)
 
 # Block of Gunpowder
-_Added in 1.1.0\_stable_
+_Added in 1.2.0\_stable_
 
 Block of gunpowder is made with 9 gunpowder. It operates much like sand, and its texture is similar to sand, but recoloured to the colours of the gunpowder item. It can be made back into gunpowder. Like sand, it is affected by gravity. Additionally, it is flammable, like wood. It drops itself like sand.
 

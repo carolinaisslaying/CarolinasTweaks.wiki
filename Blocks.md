@@ -71,3 +71,14 @@ It has the following crafting recipes:
 ![image](https://github.com/user-attachments/assets/072e0a24-390c-40df-81b3-7af76369c6f6)
 
 ![image](https://github.com/user-attachments/assets/f3986dab-f91d-4aa8-8afc-2c1d8d2e655e)
+
+# Block of Leather
+_Added in 1.3.0\_stable_
+
+Block of leather is made with 9 leather.
+
+It has the following crafting recipes:
+
+![image](https://github.com/user-attachments/assets/d70e9e77-d677-4eb9-afb2-b73d87988ec7)
+
+![image](https://github.com/user-attachments/assets/6cfbd77a-95ac-468f-baa2-06ee22b24fa5)

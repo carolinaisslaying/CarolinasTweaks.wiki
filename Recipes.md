@@ -2,7 +2,15 @@
 
 This is a list of all of the additional recipes added into by Carolina's Tweaks that aren't tied to any of our items and blocks. For example, recipes for existing mods such as Create.
 
-## Soul Sand (bulk haunting)
+## Bells (crafting)
+_Added in 1.3.0\_stable_
+
+The slab accepts any wooden slab.
+
+![image](https://github.com/user-attachments/assets/6740da8d-68a5-4513-82e5-3c93f28310e9)
+
+
+## Soul Sand (Create: bulk haunting)
 _Added in 1.0.2\_alpha_
 
 One soul sand yields a 12% chance for both (separately) three quartz and one gold nugget. 
@@ -10,7 +18,7 @@ One soul sand yields a 12% chance for both (separately) three quartz and one gol
 ![image](https://github.com/user-attachments/assets/5d14f9b4-312b-43eb-9436-fb87a053260e)
 ![image](https://github.com/user-attachments/assets/b3d3d3fe-d2c9-40ad-8573-7f867d472136)
 
-## Soul Soil (milling)
+## Soul Soil (Create: milling)
 _Added in 1.0.3\_alpha_
 
 One soul soil yields a 100% chance of one soul sand and a 25% chance of one gunpowder.
@@ -18,7 +26,7 @@ One soul soil yields a 100% chance of one soul sand and a 25% chance of one gunp
 ![image](https://github.com/user-attachments/assets/98d3538b-873a-45e5-8f58-0f386bc5c37b)
 ![image](https://github.com/user-attachments/assets/37281882-defd-4be6-bfff-a1dca3f39b9c)
 
-## Quartz (crafting)
+## Quartz (Create: crafting)
 _Added in 1.1.0\_stable_
 
 Quartz can be crafted with a block of quartz, turning it back into 4 quartz. 

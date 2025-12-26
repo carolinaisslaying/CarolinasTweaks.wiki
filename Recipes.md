@@ -33,7 +33,7 @@ Quartz can be crafted with a block of quartz, turning it back into 4 quartz.
 
 ![image](https://github.com/user-attachments/assets/227d94cf-a4c0-4f48-a2a8-05cd954dca64)
 
-## Nether Bricks
+## Nether Bricks (Create: crushing)
 _Added in 1.3.3\_stable_
 
 Two nether bricks item can be made from crushing one nether bricks block. There is also an additional 25% chance of a single cinder flour.

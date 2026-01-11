@@ -40,4 +40,20 @@ Two nether bricks item can be made from crushing one nether bricks block. There 
 
 <img width="1131" height="1186" alt="image" src="https://github.com/user-attachments/assets/66a0a98f-7585-4393-a8fd-4f3e65574e09" />
 
+## The Factory Must Go On: Concrete (Create: mixing)
+_Added in 1.3.4\_stable_
 
+Super-heated mixing of 1,000 mB of liquid concrete from TFMG will turn into 1 TFMG concrete block.
+<img width="1039" height="881" alt="image" src="https://github.com/user-attachments/assets/bad08fd1-5265-40d8-a9d2-834175d59d54" />
+
+## The Factory Must Go On: Cinder Block (Create: mixing)
+_Added in 1.3.4\_stable_
+
+Super-heated mixing of 1,000 mB of liquid concrete from TFMG with 6 TFMG cinder bricks and 2 TFMG rebar will make 8 TFMG cinder block.
+<img width="1050" height="861" alt="image" src="https://github.com/user-attachments/assets/c2a6860c-1e81-44e7-97e3-2602304f8ec3" />
+
+## Ad Astra: Steel ingot (Create: mixing)
+_Added in 1.3.4\_stable_
+
+Super-heated mixing of 1 coal or charcoal and an iron ingot will make 1 ad astra steel ingot.
+![20260111-0651-59 1214390](https://github.com/user-attachments/assets/97e9bb3d-c873-4471-ae2d-87a1547c91a7)

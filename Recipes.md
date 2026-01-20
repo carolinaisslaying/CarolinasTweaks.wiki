@@ -57,3 +57,9 @@ _Added in 1.3.4\_stable_
 
 Super-heated mixing of 1 coal or charcoal and an iron ingot will make 1 ad astra steel ingot.
 ![20260111-0651-59 1214390](https://github.com/user-attachments/assets/97e9bb3d-c873-4471-ae2d-87a1547c91a7)
+
+## Golden Carrot (Create: mixing)
+_Added in 1.3.5\_stable_
+
+Mixing of 1 carrot with 6 golden nuggets will make 1 golden carrot.
+<img width="953" height="873" alt="image" src="https://github.com/user-attachments/assets/97ded4c5-a96b-4aa4-b83c-d0c4b925c4f7" />

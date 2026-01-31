@@ -63,3 +63,13 @@ _Added in 1.3.5\_stable_
 
 Mixing of 1 carrot with 6 golden nuggets will make 1 golden carrot.
 <img width="953" height="873" alt="image" src="https://github.com/user-attachments/assets/97ded4c5-a96b-4aa4-b83c-d0c4b925c4f7" />
+
+## Redstone (Create: mixing)
+_Added in 1.3.6\_stable_
+
+Super-heated mixing 1000mB of lava with one quartz, one glowstone and one cinder flour will produce two redstone.
+<img width="1185" height="1103" alt="image" src="https://github.com/user-attachments/assets/35ef868d-2ca5-4d08-99fd-1c336de46d72" />
+
+## Copper Oxidisation (Create: spouting)
+_Added in 1.3.6\_stable_
+Spouting any block within base Minecraft or Create that can be oxidised with water 500mB will oxidise it to the next level.

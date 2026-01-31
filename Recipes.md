@@ -72,4 +72,5 @@ Super-heated mixing 1000mB of lava with one quartz, one glowstone and one cinder
 
 ## Copper Oxidisation (Create: spouting)
 _Added in 1.3.6\_stable_
-Spouting any block within base Minecraft or Create that can be oxidised with water 500mB will oxidise it to the next level.
+
+Spouting any block within base Minecraft or Create that can be oxidised with water 500mB will oxidise it to the next level. Check JEI for further information.

@@ -75,7 +75,9 @@ _Added in 1.3.6\_stable_
 
 Spouting any block within base Minecraft or Create that can be oxidised with water 500mB will oxidise it to the next level. Check JEI for further information.
 
-# TFMG Steel Plate (Create: sequenced assembly)
+## The Factory Must Go On: Steel Plate (Create: sequenced assembly)
 _Added in 1.4.0\_stable_
 
 If you have both Ad Astra and TFMG installed, Ad Astra's steel plate can be used in place of the TFMG steel plate. As a result, the TFMG steel plate sequenced assembly recipe is disabled by this mod, as personally I found it quite annoying due to it overriding Ad Astra's Create-compatible recipe, making it harder to make steel plates for Ad Astra items.
+
+If you do not have Ad Astra installed, the recipe will remain enabled.
